@@ -7,16 +7,18 @@ General Medicine MCQ practice for FCPS Part 2: explanations, one-liners, mnemoni
 2. Android: tap **⋮ → Add to Home screen** (or **Install app**). iPhone: tap **Share → Add to Home Screen**.
 3. Open it once while online. After that it works with no internet.
 
-Progress and notes are saved on the device. Use **Back up progress** / **Restore a backup** / **Paste from online app** on the home screen to move them.
+Progress and notes are saved on the device. Use **Back up progress**, **Choose backup file** or **Paste from online app** (under "Offline app" on the home screen) to move them.
 
-## Updating the question bank
-1. Replace `data/bank.json` with a new export.
-2. Run `python3 tools/build.py` (this rebuilds `index.html` and bumps the offline cache in `sw.js`).
+## Updating the app
+**On the phone (no code needed):** open the online app in Chrome and tap **Download offline update** (under "Offline app" on its home screen). Then open this app, tap **Install update** in the same section and choose that file. New questions, features and your online answers come in; answers saved here stay.
+
+**On the website (for everyone who installs it fresh):**
+1. Download an offline update file from the online app.
+2. Run `python3 tools/build.py path/to/FCPS-MCQ-offline-YYYY-MM-DD.html`. It keeps the app and question bank, drops personal answers and notes, writes `index.html` and bumps the offline cache in `sw.js`.
 3. Commit and push. Installed apps pick up the new version the next time they open online.
 
 ## Files
-- `index.html`: the app, with the question bank built in (generated, don't edit by hand)
-- `tools/template.html`: the app's source
-- `tools/build.py`: builds `index.html` from the template and `data/bank.json`
-- `sw.js`: offline support
+- `index.html`: the app with the question bank built in (generated from the online app, don't edit by hand)
+- `tools/build.py`: builds `index.html` from an offline update file
+- `sw.js`: offline support (an update installed from a file is kept in its own cache)
 - `manifest.webmanifest`, `icon-*.png`: home-screen app details
