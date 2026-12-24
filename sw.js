@@ -1,6 +1,6 @@
 // Offline support: keeps the app and question bank on the phone.
 // Opens instantly from the saved copy, and fetches any new version in the background for next time.
-const C='fcps2-bd6fa540c2';
+const C='fcps2-dce8bdfb7b';
 // An update file installed from the app (Install update) lives in its own cache and is never cleared here.
 const UPC='fcps2-user-update';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./icon-maskable.png'];
