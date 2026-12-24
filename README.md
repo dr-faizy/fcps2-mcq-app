@@ -1,11 +1,13 @@
 # FCPS-2 MCQ practice
 
-General Medicine MCQ practice for FCPS Part 2: explanations, one-liners, mnemonics, redrawn tables and flowcharts, revision lists, a daily target and your own notes on any question. It works offline and can be added to a phone's home screen.
+General Medicine MCQ practice for FCPS Part 2: explanations, one-liners, mnemonics, redrawn tables and flowcharts, revision lists, a daily target, study time, topic search and your own notes on any question. It works offline and can be added to a phone's home screen.
 
 ## Install on your phone
 1. Open the site link in **Chrome** (Android) or **Safari** (iPhone).
 2. Android: tap **⋮ → Add to Home screen** (or **Install app**). iPhone: tap **Share → Add to Home Screen**.
 3. Open it once while online. After that it works with no internet.
+
+**Search or ask AI** finds the MCQs on a topic offline. Looking up a term with AI needs internet: this app opens the question in Claude, while the online app answers on the page.
 
 Progress and notes are saved on the device. Use **Back up progress**, **Choose backup file** or **Paste from online app** (under "Offline app" on the home screen) to move them.
 
