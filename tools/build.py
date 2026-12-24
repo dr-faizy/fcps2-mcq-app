@@ -2,7 +2,7 @@
 
 The online app's "Download offline update" button makes one HTML file with the app's newest code, the question
 bank and the person's progress. This script keeps the code and question bank, drops the personal part (answers,
-notes, daily record), writes index.html and bumps the offline cache in sw.js so installed apps fetch it.
+notes, daily record, study time), writes index.html and bumps the offline cache in sw.js so installed apps fetch it.
 
 Run from the repo root:  python3 tools/build.py path/to/FCPS-MCQ-offline-YYYY-MM-DD.html
 """
@@ -15,7 +15,7 @@ i = src.index(start_tag) + len(start_tag)
 j = src.index('</script>', i)
 data = json.loads(src[i:j])
 assert data.get('chapters') and data.get('q'), 'not an offline update file'
-data.update(progress={}, notes={}, plan=None, made=int(time.time() * 1000))
+data.update(progress={}, notes={}, plan=None, study={}, made=int(time.time() * 1000))
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 (root / 'index.html').write_text(src[:i] + blob + src[j:], encoding='utf-8')
 
