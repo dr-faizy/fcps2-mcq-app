@@ -1,6 +1,6 @@
 # FCPS-2 MCQ practice
 
-General Medicine MCQ practice for FCPS Part 2: explanations, one-liners, mnemonics, redrawn tables and flowcharts, revision lists, a daily target, study time, topic search and your own notes on any question. It works offline and can be added to a phone's home screen.
+General Medicine MCQ practice for FCPS Part 2: explanations, one-liners, mnemonics, topic sketches, redrawn tables and flowcharts, revision lists, results by try, a mistake notebook, a daily target, study time, topic search and your own notes on any question. It works offline and can be added to a phone's home screen.
 
 ## Install on your phone
 1. Open the site link in **Chrome** (Android) or **Safari** (iPhone).
